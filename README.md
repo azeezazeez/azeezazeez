@@ -26,56 +26,13 @@
 
 <div align="center">
 
-<table>
-<tr>
-
-<td align="center" width="80">
-<a href="https://github.com/azeezazeez">
-<img src="https://img.icons8.com/?size=100&id=62856&format=png&color=000000" width="38" height="38" alt="GitHub"/>
-</a>
-</td>
-
-<td align="center" width="80">
-<a href="https://linkedin.com/in/azeezazeez">
-<img src="https://img.icons8.com/?size=100&id=13930&format=png&color=000000" width="38" height="38" alt="LinkedIn"/>
-</a>
-</td>
-
-<td align="center" width="80">
-<a href="mailto:itsazeezwork@gmail.com">
-<img src="https://img.icons8.com/?size=100&id=P7UIlhbpWzZm&format=png&color=000000" width="38" height="38" alt="Email"/>
-</a>
-</td>
-
-<td align="center" width="80">
-<a href="https://instagram.com/__azeez__azeez">
-<img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" height="38" alt="Instagram"/>
-</a>
-</td>
-
-<td align="center" width="80">
-<a href="https://leetcode.com/azeez3646">
-<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="38" height="38" alt="LeetCode"/>
-</a>
-</td>
-
-<td align="center" width="80">
-<a href="https://abdul-azeez.vercel.app">
-<img src="https://img.icons8.com/?size=100&id=61977&format=png&color=000000" width="38" height="38" alt="Portfolio"/>
-</a>
-</td>
-
-</tr>
-</table>
-
-<sub>
-GitHub&nbsp;&nbsp;•&nbsp;&nbsp;
-LinkedIn&nbsp;&nbsp;•&nbsp;&nbsp;
-Email&nbsp;&nbsp;•&nbsp;&nbsp;
-Instagram&nbsp;&nbsp;•&nbsp;&nbsp;
-LeetCode&nbsp;&nbsp;•&nbsp;&nbsp;
-Portfolio
-</sub>
+<a href="https://github.com/azeezazeez"><img src="./btn-github.svg" width="180" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/azeezazeez"><img src="./btn-linkedin.svg" width="180" alt="LinkedIn"/></a>
+<a href="mailto:itsazeezwork@gmail.com"><img src="./btn-email.svg" width="180" alt="Email"/></a>
+<br>
+<a href="https://instagram.com/__azeez__azeez"><img src="./btn-instagram.svg" width="180" alt="Instagram"/></a>
+<a href="https://leetcode.com/azeez3646"><img src="./btn-leetcode.svg" width="180" alt="LeetCode"/></a>
+<a href="https://abdul-azeez.vercel.app"><img src="./btn-portfolio.svg" width="180" alt="Portfolio"/></a>
 
 </div>
 
@@ -390,7 +347,7 @@ alt="GitHub Contribution Streak"
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=LANGUAGE%20AND%20TOOLS&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:06B6D4,50:2563EB,75:7C3AED,100:EC4899" width="100%" alt="LANGUAGE & TOOLS"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=CONTRIBUTION%20STREAK" width="100%" alt="Language & Tools animated title"/>
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=LANGUAGE%20AND%20TOOLS" width="100%" alt="Language & Tools animated title"/>
 
 </div>
 
@@ -566,89 +523,13 @@ alt="Cloud Technologies"
 
 <div align="center">
 
-<table>
-<tr>
-
-<td align="center" width="90">
-
-<a href="https://github.com/azeezazeez">
-<img
-src="https://img.icons8.com/?size=100&id=62856&format=png&color=000000"
-width="36"
-height="36"
-alt="GitHub"
-/>
-</a>
-
-</td>
-
-<td align="center" width="90">
-
-<a href="https://linkedin.com/in/azeezazeez">
-<img
-src="https://img.icons8.com/?size=100&id=13930&format=png&color=000000"
-width="36"
-height="36"
-alt="LinkedIn"
-/>
-</a>
-
-</td>
-
-<td align="center" width="90">
-
-<a href="mailto:itsazeezwork@gmail.com">
-<img
-src="https://img.icons8.com/?size=100&id=P7UIlhbpWzZm&format=png&color=000000"
-width="36"
-height="36"
-alt="Email"
-/>
-</a>
-
-</td>
-
-<td align="center" width="90">
-
-<a href="https://instagram.com/__azeez__azeez">
-<img
-src="https://cdn.simpleicons.org/instagram/E4405F"
-width="36"
-height="36"
-alt="Instagram"
-/>
-</a>
-
-</td>
-
-<td align="center" width="90">
-
-<a href="https://leetcode.com/azeez3646">
-<img
-src="https://cdn.simpleicons.org/leetcode/FFA116"
-width="36"
-height="36"
-alt="LeetCode"
-/>
-</a>
-
-</td>
-
-<td align="center" width="90">
-
-<a href="https://abdul-azeez.vercel.app">
-<img
-src="https://img.icons8.com/?size=100&id=61977&format=png&color=000000"
-width="36"
-height="36"
-alt="Portfolio"
-/>
-</a>
-
-</td>
-
-</tr>
-</table>
+<a href="https://github.com/azeezazeez"><img src="./btn-github.svg" width="180" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/azeezazeez"><img src="./btn-linkedin.svg" width="180" alt="LinkedIn"/></a>
+<a href="mailto:itsazeezwork@gmail.com"><img src="./btn-email.svg" width="180" alt="Email"/></a>
+<br>
+<a href="https://instagram.com/__azeez__azeez"><img src="./btn-instagram.svg" width="180" alt="Instagram"/></a>
+<a href="https://leetcode.com/azeez3646"><img src="./btn-leetcode.svg" width="180" alt="LeetCode"/></a>
+<a href="https://abdul-azeez.vercel.app"><img src="./btn-portfolio.svg" width="180" alt="Portfolio"/></a>
 
 <br>
 
