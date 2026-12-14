@@ -223,28 +223,8 @@ Multi-model AI chat with Groq and Gemini, RAG, Redis-backed sessions, email OTP 
 
 <div align="center">
 
-<a href="https://github.com/azeezazeez/Twinkle-AI"
-   target="_blank"
-   rel="noopener noreferrer">
-<img
-src="https://cdn.simpleicons.org/github/38BDF8"
-width="28"
-height="28"
-alt="GitHub"
-border="0"
-/>
-</a>&nbsp;&nbsp;
-<a href="https://twinkleai.vercel.app"
-   target="_blank"
-   rel="noopener noreferrer">
-<img
-src="https://img.icons8.com/ios-filled/50/38BDF8/globe.png"
-width="28"
-height="28"
-alt="Live Website"
-border="0"
-/>
-</a>
+<a href="https://github.com/azeezazeez/Twinkle-AI"><img src="./btn-github.svg" width="140" alt="GitHub"/></a>
+<a href="https://twinkleai.vercel.app"><img src="./btn-live.svg" width="140" alt="Live Demo"/></a>
 
 </div>
 
@@ -284,28 +264,8 @@ alt="Zyphora E-Commerce"
 
 <div align="center">
 
-<a href="https://github.com/azeezazeez/Zyphora-Ecommerce"
-   target="_blank"
-   rel="noopener noreferrer">
-<img
-src="https://cdn.simpleicons.org/github/38BDF8"
-width="28"
-height="28"
-alt="GitHub"
-border="0"
-/>
-</a>&nbsp;&nbsp;
-<a href="https://zyphora-cart.vercel.app"
-   target="_blank"
-   rel="noopener noreferrer">
-<img
-src="https://img.icons8.com/ios-filled/50/38BDF8/globe.png"
-width="28"
-height="28"
-alt="Live Website"
-border="0"
-/>
-</a>
+<a href="https://github.com/azeezazeez/Zyphora-Ecommerce"><img src="./btn-github.svg" width="140" alt="GitHub"/></a>
+<a href="https://zyphora-cart.vercel.app"><img src="./btn-live.svg" width="140" alt="Live Demo"/></a>
 
 </div>
 
@@ -318,18 +278,7 @@ border="0"
 
 <div align="center">
 
-<a href="https://github.com/azeezazeez?tab=repositories">
-<img
-src="https://cdn.simpleicons.org/github/38BDF8"
-width="35"
-height="35"
-alt="All Repositories"
-/>
-</a>
-
-<br>
-
-<sub>Explore all repositories</sub>
+<a href="https://github.com/azeezazeez?tab=repositories"><img src="./btn-repos.svg" width="220" alt="All Repositories"/></a>
 
 </div>
 
@@ -442,14 +391,7 @@ alt="Cloud Technologies"
 
 <div align="center">
 
-<a href="https://drive.google.com/file/d/1yXHQwwCsqka1ictkFP9j4t0q8Syb6dk2/view?usp=sharing" target="_blank" rel="noopener noreferrer">
-  <img
-    src="https://img.icons8.com/?size=100&id=44834&format=png&color=000000"
-    alt="AZEEZ_RESUME"
-  />
-  <br>
-  <b>View My Resume</b>
-</a>
+<a href="https://drive.google.com/file/d/1yXHQwwCsqka1ictkFP9j4t0q8Syb6dk2/view?usp=sharing"><img src="./btn-resume.svg" width="240" alt="View My Resume"/></a>
 
 </div>
 
