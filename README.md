@@ -12,7 +12,6 @@
 
 <br><br>
 
-![Profile Views](https://github-view-counter.vercel.app/api?username=azeezazeez&base=619&label=Profile+Views%3A&bgColor=000000&color=B0B0B0&labelColor=B0B0B0&iconColor=B0B0B0&style=for-the-badge)
 
 </div>
 
@@ -45,7 +44,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=ABOUT%20ME&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:0E75B6,50:7C3AED,75:EC4899,100:06B6D4" width="100%" alt="ABOUT ME"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=ABOUT%20ME" width="100%" alt="ABOUT ME animated title"/>
 
 </div>
 
@@ -157,8 +155,27 @@ alt="Current Technology Focus"
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=EXPERIENCE&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:06B6D4,50:2563EB,75:7C3AED,100:EC4899" width="100%" alt="EXPERIENCE"/>
+
+</div>
+
+### 💼 Java Developer Intern, V Cube Software Solutions
+*Hyderabad • Aug 2025 – Feb 2026*
+
+- Developed 50+ REST APIs with Java, Spring Boot and Spring Security
+- Reduced API response time by 30% with Redis caching
+- Built the data layer with JPA, Hibernate and PostgreSQL
+- Documented APIs with Swagger/OpenAPI and supported Docker deployments through GitHub Actions
+
+<br>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:06B6D4,50:7C3AED,100:EC4899" width="85%" alt="RGB separator"/>
+</div>
+
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=FEATURED%20PROJECTS&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:7C3AED,50:EC4899,75:F97316,100:06B6D4" width="100%" alt="FEATURED PROJECTS"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=FEATURED%20PROJECTS" width="100%" alt="FEATURED PROJECTS animated title"/>
 
 </div>
 
@@ -194,14 +211,14 @@ alt="Twinkle AI"
 </a>
 
 <p>
-AI-powered conversational application focused on an interactive
-chatbot experience.
+Multi-model AI chat with Groq and Gemini, RAG, Redis-backed sessions, email OTP verification and Google login.
 </p>
 
 <p>
-<code>AI</code>
-<code>API</code>
-<code>Web</code>
+<code>Spring Boot</code>
+<code>Redis</code>
+<code>RAG</code>
+<code>React</code>
 </p>
 
 <div align="center">
@@ -255,14 +272,14 @@ alt="Zyphora E-Commerce"
 </a>
 
 <p>
-Full-stack e-commerce application designed around realistic
-shopping workflows.
+30+ REST APIs with JWT and role-based access, covering products, cart, wishlist, orders and admin operations.
 </p>
 
 <p>
-<code>Full Stack</code>
-<code>E-Commerce</code>
-<code>Web</code>
+<code>Spring Boot</code>
+<code>JWT</code>
+<code>PostgreSQL</code>
+<code>React</code>
 </p>
 
 <div align="center">
@@ -325,7 +342,6 @@ alt="All Repositories"
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=CONTRIBUTION%20STREAK&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:06B6D4,50:2563EB,75:7C3AED,100:EC4899" width="100%" alt="CONTRIBUTION STREAK"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=CONTRIBUTION%20STREAK" width="100%" alt="CONTRIBUTION STREAK animated title"/>
 
 </div>
 
@@ -347,7 +363,6 @@ alt="GitHub Contribution Streak"
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=LANGUAGE%20AND%20TOOLS&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:06B6D4,50:2563EB,75:7C3AED,100:EC4899" width="100%" alt="LANGUAGE & TOOLS"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=LANGUAGE%20AND%20TOOLS" width="100%" alt="Language & Tools animated title"/>
 
 </div>
 
@@ -374,9 +389,13 @@ alt="Frontend Technologies"
 🌱 Backend
 
 <img
-src="https://skillicons.dev/icons?i=spring"
-alt="Backend Technologies"
+src="https://skillicons.dev/icons?i=spring,hibernate,postgres,redis"
+alt="Spring, Hibernate, PostgreSQL, Redis"
 />
+
+<br>
+
+<sub>Spring Boot • Spring Security • Hibernate/JPA • JWT • REST APIs • Redis • PostgreSQL</sub>
 
 <br><br>
 
@@ -417,81 +436,7 @@ alt="Cloud Technologies"
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=LEARNING%20PIPELINE&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:F97316,50:EC4899,75:7C3AED,100:06B6D4" width="100%" alt="LEARNING PIPELINE"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=LEARNING%20PIPELINE" width="100%" alt="LEARNING PIPELINE animated title"/>
-
-</div>
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="170">
-
-<img src="https://skillicons.dev/icons?i=java" width="50" alt="Java"/>
-
-<br><br>
-
-<b>Java Full Stack</b>
-
-</td>
-
-<td align="center" width="170">
-
-<img src="https://skillicons.dev/icons?i=spring" width="50" alt="Spring Boot"/>
-
-<br><br>
-
-<b>Spring Boot</b>
-
-</td>
-
-<td align="center" width="170">
-
-<img src="https://skillicons.dev/icons?i=react" width="50" alt="React"/>
-
-<br><br>
-
-<b>React</b>
-
-</td>
-
-<td align="center" width="170">
-
-<img src="https://skillicons.dev/icons?i=docker" width="50" alt="Docker"/>
-
-<br><br>
-
-<b>Docker</b>
-
-</td>
-
-<td align="center" width="170">
-
-<img src="https://skillicons.dev/icons?i=ai" width="50" alt="AI"/>
-
-<br><br>
-
-<b>AI Applications</b>
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
-<br>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:06B6D4,50:7C3AED,100:EC4899" width="85%" alt="RGB separator"/>
-</div>
-
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=RESUME&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:06B6D4,50:7C3AED,75:EC4899,100:020617" width="100%" alt="RESUME"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=RESUME" width="100%" alt="RESUME animated title"/>
 
 </div>
 
@@ -517,7 +462,6 @@ alt="Cloud Technologies"
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=LET%27S%20CONNECT&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=twinkling&color=0:020617,25:EC4899,50:F97316,75:06B6D4,100:7C3AED" width="100%" alt="LET'S CONNECT"/>
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&repeat=false&width=900&height=45&lines=LET%27S%20CONNECT" width="100%" alt="LET'S CONNECT animated title"/>
 
 </div>
 
